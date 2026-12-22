@@ -1,6 +1,5 @@
 import java.util.Locale;
 
-/** Stores credentials only in fixed-size arrays. */
 public final class AuthenticationService {
     private static final int MAX_USERS = 15;
     private final String[] names = new String[MAX_USERS];

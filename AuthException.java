@@ -1,4 +1,3 @@
-/** Checked exceptions for expected authentication errors. */
 public abstract class AuthException extends Exception {
     protected AuthException(String message) {
         super(message);
